@@ -1,2 +1,30 @@
 producao_limpa.csv
 PRODUÇÃO_FILIAL_rev00.xlsx
+
+# Ignorar arquivos de cache e temporários do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Ignorar pastas de ambiente virtual
+venv/
+env/
+
+# Ignorar arquivos de dados gerados localmente
+producao_limpa.csv
+
+# Ignorar arquivos de banco de dados local (se houver)
+*.db
+*.sqlite
+
+# Ignorar arquivos de configuração sensíveis (se houver)
+*.env
+.env
+
+# Ignorar arquivos de log
+*.log
+
+# Ignorar arquivos do VS Code (opcional, mas recomendado)
+.vscode/
